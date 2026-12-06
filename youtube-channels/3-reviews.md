@@ -9,7 +9,7 @@ Each episode digs into the real events, people and details behind a film, and ho
 
 **Best videos:**
 1. [History Buffs: Master and Commander](https://www.youtube.com/watch?v=_Iwea41ua0Y)
-2. [History Buffs: Rome Season One](https://www.youtube.com/watch?v=fDTmgHCVWgg)
-3. [History Buffs: Goodfellas](https://www.youtube.com/watch?v=vc4mBGIDEeU)
+2. [History Buffs: Goodfellas](https://www.youtube.com/watch?v=vc4mBGIDEeU)
+3. [History Buffs: Rome Season One](https://www.youtube.com/watch?v=fDTmgHCVWgg)
 
 **Review:** History Buffs occupies a rare space where film criticism and historical analysis meet. Its strength lies in a pragmatic approach to accuracy: rather than penalising every liberty, the host weighs historical fidelity against cinematic craft, recognising when a departure from the record serves the drama. Nor is it uncritical: alongside its celebrations of favourites, it offers candid takedowns of films that fall short. The films it champions are consistently well chosen, making it as valuable a source of recommendations as of insight.
