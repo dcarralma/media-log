@@ -52,7 +52,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 Two folders add one extra bullet at the end, after Review:
 
 - **Films** add **Watched at** (where I watched it, and with whom).
-- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score/5`.
+- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) (Year) · score/5`.
 
 ### Creator column per folder
 

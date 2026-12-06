@@ -4,4 +4,4 @@ Every channel I follow, with its score ([scoring](../README.md#scoring)). Sorted
 
 | Date | Year | Title | Host | Score |
 |---|---|---|---|---|
-| 2026-12-06 | – | History Buffs | Nick Hodges | 4/5 |
+| 2026-12-06 | 2015 | History Buffs | Nick Hodges | 4/5 |
