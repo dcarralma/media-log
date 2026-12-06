@@ -1,6 +1,6 @@
 # Films: Reviews
 
-Longer write-ups of some of what I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
+Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
 ## 26/12/05 · Congo Boy · 2.5/5
 

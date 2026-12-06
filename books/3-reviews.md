@@ -1,6 +1,6 @@
 # Books: Reviews
 
-Longer write-ups of some of what I've read, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
+Full reviews of everything I've read, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
 ## 26/12/06 · Semley's Necklace · 3.5/5
 

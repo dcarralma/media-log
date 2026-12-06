@@ -1,6 +1,6 @@
 # YouTube Channels: Reviews
 
-Longer write-ups of the channels I follow, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
+Full reviews of every channel I follow, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
 ## 26/12/06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon) · 4/5
 
