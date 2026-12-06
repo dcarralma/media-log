@@ -2,44 +2,47 @@
 
 My personal log of films, series, books, video games, music and YouTube channels: what I want to get to, what I've finished, how I rated it, and what I thought.
 
-## Folders
+## Folders and files
 
-| Folder | What's in it |
-|---|---|
-| [`films/`](films/) | Films and documentaries |
-| [`series/`](series/) | TV series |
-| [`books/`](books/) | Books |
-| [`video-games/`](video-games/) | Video games |
-| [`music/`](music/) | Albums and music |
-| [`youtube-channels/`](youtube-channels/) | YouTube channels |
+There's one folder per medium, and every folder has the same three files:
 
-## Files in each folder
+| Folder | Backlog | Reviews summary | Reviews |
+|---|---|---|---|
+| [`films/`](films/) | [`1-backlog.md`](films/1-backlog.md) | [`2-reviews-summary.md`](films/2-reviews-summary.md) | [`3-reviews.md`](films/3-reviews.md) |
+| [`series/`](series/) | [`1-backlog.md`](series/1-backlog.md) | [`2-reviews-summary.md`](series/2-reviews-summary.md) | [`3-reviews.md`](series/3-reviews.md) |
+| [`books/`](books/) | [`1-backlog.md`](books/1-backlog.md) | [`2-reviews-summary.md`](books/2-reviews-summary.md) | [`3-reviews.md`](books/3-reviews.md) |
+| [`video-games/`](video-games/) | [`1-backlog.md`](video-games/1-backlog.md) | [`2-reviews-summary.md`](video-games/2-reviews-summary.md) | [`3-reviews.md`](video-games/3-reviews.md) |
+| [`music/`](music/) | [`1-backlog.md`](music/1-backlog.md) | [`2-reviews-summary.md`](music/2-reviews-summary.md) | [`3-reviews.md`](music/3-reviews.md) |
+| [`youtube-channels/`](youtube-channels/) | [`1-backlog.md`](youtube-channels/1-backlog.md) | [`2-reviews-summary.md`](youtube-channels/2-reviews-summary.md) | [`3-reviews.md`](youtube-channels/3-reviews.md) |
 
-Every folder has the same three files. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
+- **`1-backlog.md`**: what I want to get to next, and who or what recommended it.
+- **`2-reviews-summary.md`**: everything I've finished, with its score.
+- **`3-reviews.md`**: longer write-ups of the titles I want to say more about.
 
-| File | What's in it |
-|---|---|
-| `1-backlog.md` | Backlog: what I want to get to next |
-| `2-reviews-summary.md` | What I've finished, with a score |
-| `3-reviews.md` | Longer write-ups of some of what I've finished |
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
 
-Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`), one intro line, then its content. "Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel.
+"Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel. When I finish something, it moves from the backlog to the reviews summary, and optionally gets a review.
 
-### 1. Backlog
+## 1. Backlog
 
-- Columns: **Title · Creator · Year · Recommended by**, the same in every folder (Creator is named per medium, see below).
-- Sorted by year of release, newest first (for channels, the year the channel launched).
-- When I finish something, it moves from here to the reviews summary.
+| Title | Creator | Year | Recommended by |
+|---|---|---|---|
 
-### 2. Reviews summary
+- Sorted by year, newest first.
+- "Recommended by" says who suggested it, or why I want to get to it.
 
-- Columns: **Date · Title · Creator · Year · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YY/MM/DD).
-- Sorted by date logged, newest first.
+## 2. Reviews summary
+
+| Date | Title | Creator | Year | Score |
+|---|---|---|---|---|
+
+- Date is the day I logged it.
+- Sorted by date, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
-### 3. Reviews
+## 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading (date logged, title, year, score, e.g. `## 26/12/05 · Congo Boy (2026) · 2.5/5`) plus one bulleted list, in this order:
+Same order as the reviews summary (date, newest first). Each entry is a heading plus one bulleted list:
 
 ```
 ## YY/MM/DD · Title (Year) · score/5
@@ -49,12 +52,14 @@ Only for the titles I want to say more about, in the same order as the reviews s
 - **Review:** what I thought.
 ```
 
-Two folders add one extra bullet at the end, after Review:
+Two folders add one bullet at the end, after Review:
 
-- **Films** add **Watched at** (where I watched it, and with whom).
-- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YY/MM/DD · [Channel name](channel link) (Year) · score/5`.
+- **Films:** **Watched at:** where I watched it, and with whom.
+- **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) (Year) · score/5`.
 
-### Creator column per folder
+## Creator and Year per folder
+
+The "Creator" column (and the matching review bullet) is named per medium:
 
 | Folder | Creator column | Year means |
 |---|---|---|
@@ -65,7 +70,11 @@ Two folders add one extra bullet at the end, after Review:
 | `music/` | Artist (Title is the album) | Released |
 | `youtube-channels/` | Host | Channel launched |
 
-A dash (–) marks a value I don't know or haven't given yet.
+## Formats
+
+- **Dates:** YY/MM/DD (e.g. 26/12/05).
+- **Scores:** out of 5, written as e.g. 4/5 or 4.5/5, in the reviews summary and in the review heading.
+- **Unknown values:** a dash (–).
 
 ## Scoring
 
@@ -77,7 +86,7 @@ A dash (–) marks a value I don't know or haven't given yet.
 | 2 | Fine |
 | 1 | Didn't like |
 
-Half points are allowed (for example 2.5). Scores are written as e.g. 4.5/5, in the summary table and in the review heading.
+Half points are allowed (for example 2.5).
 
 ## AI disclosure
 
