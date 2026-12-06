@@ -2,6 +2,12 @@
 
 Longer write-ups of some of what I've read, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/06 · Dune (1965) · 2.5/5
+
+- **Author:** Frank Herbert
+- **Summary:** Duke Leto Atreides is ordered by the Emperor to take over Arrakis, the desert planet that is the only source of the precious spice melange, though he suspects the posting is a trap set by the rival House Harkonnen. When it is, his son Paul and Paul's mother Jessica flee into the deep desert and seek refuge among the native Fremen.
+- **Review:** Few novels have ideas this rich: an ecology built from the sand up, religion engineered as a political tool, and a sharp suspicion of messiahs. Yet the experience of reading it rarely matches the brilliance of its conception; the prose is stiff, the pacing uneven, and the characters serve the themes more than they live. It is a book whose ideas are more rewarding to think about, or to read about in summary, in the spirit of Vonnegut's Kilgore Trout, than its pages are to read.
+
 ## 26/12/06 · Semley's Necklace (1964) · 3.5/5
 
 - **Author:** Ursula K. Le Guin
