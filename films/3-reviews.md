@@ -15,7 +15,7 @@ Full reviews of everything I've watched, in the same order as [2-reviews-summary
 - **Director:** Kleber Mendonça Filho
 - **Year:** 2025
 - **Summary:** In 1977, under Brazil's military dictatorship, Armando (Wagner Moura), a researcher who crossed powerful people, flees to his native Recife during Carnival under the alias Marcelo. He hides among others on the run while waiting for forged passports to leave the country with his young son.
-- **Review:** Mendonça Filho's period thriller is a feast for the eyes: its saturated colours and textures make 1970s Recife feel thrillingly alive. Remarkably, for a film set under a dictatorship, its characters radiate warmth and optimism, finding life and humour in the darkest of circumstances. The story is doled out piece by piece, and the slow assembly of the puzzle, laced with surreal flourishes, is a large part of the pleasure, even if it can leave you disoriented along the way. Demanding but richly rewarding.
+- **Review:** Mendonça Filho's period thriller is a feast for the eyes: its saturated colours and textures make 1970s Recife feel thrillingly alive. Remarkably, for a film set under a dictatorship, its characters radiate warmth and optimism, finding life and humour in the darkest of circumstances. The story is doled out piece by piece, and the slow assembly of the puzzle, laced with surreal flourishes, is a large part of the pleasure, though its fragmented structure makes it easy to get a little lost along the way. Demanding, but richly rewarding.
 - **Watched:** at home, alone
 
 ## 26/12/03 · Happy Together · 4.5/5
