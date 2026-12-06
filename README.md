@@ -11,46 +11,40 @@ My personal log of films, series, books, video games, music and YouTube channels
 | [`books/`](books/) | Books |
 | [`video-games/`](video-games/) | Video games |
 | [`music/`](music/) | Albums and music |
-| [`youtube-channels/`](youtube-channels/) | YouTube channels I follow (the exception, see below) |
+| [`youtube-channels/`](youtube-channels/) | YouTube channels |
 
 ## Files in each folder
 
-Every folder except `youtube-channels/` has the same three files, numbered so they sort in the same order:
+Every folder has the same three files:
 
-| Folder | 1. To do | 2. Summary | 3. Reviews |
-|---|---|---|---|
-| `films/` | [`1-to-watch.md`](films/1-to-watch.md) | [`2-watched-summary.md`](films/2-watched-summary.md) | [`3-watched-reviews.md`](films/3-watched-reviews.md) |
-| `series/` | [`1-to-watch.md`](series/1-to-watch.md) | [`2-watched-summary.md`](series/2-watched-summary.md) | [`3-watched-reviews.md`](series/3-watched-reviews.md) |
-| `books/` | [`1-to-read.md`](books/1-to-read.md) | [`2-read-summary.md`](books/2-read-summary.md) | [`3-read-reviews.md`](books/3-read-reviews.md) |
-| `video-games/` | [`1-to-play.md`](video-games/1-to-play.md) | [`2-played-summary.md`](video-games/2-played-summary.md) | [`3-played-reviews.md`](video-games/3-played-reviews.md) |
-| `music/` | [`1-to-listen.md`](music/1-to-listen.md) | [`2-listened-summary.md`](music/2-listened-summary.md) | [`3-listened-reviews.md`](music/3-listened-reviews.md) |
+| File | What's in it |
+|---|---|
+| `1-up-next.md` | What I want to get to next |
+| `2-finished-scores.md` | What I've finished, with a score |
+| `3-finished-reviews.md` | Longer write-ups of some of what I've finished |
 
-Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Watched Summary`), one intro line, then its content.
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Finished Scores`), one intro line, then its content. "Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel.
 
-### 1. To do (`1-to-watch`, `1-to-read`, `1-to-play`, `1-to-listen`)
-
-What I want to get to next, and who or what recommended it.
+### 1. Up next
 
 - Columns: **Year · Title · [extra] · Recommended by**
-- Sorted by year of release, newest first.
-- When I finish something, it moves from here to the summary.
+- Sorted by year of release, newest first (YouTube channels: alphabetically, with no Year column).
+- When I finish something, it moves from here to the scores list.
 
-### 2. Summary (`2-<verb>-summary`)
+### 2. Finished scores
 
-Everything I've finished, with just the score. `<verb>` is watched, read, played or listened.
+- Columns: **Date · Year · Title · [extra] · Score**. Date is the day I logged it (YYYY-MM-DD), the same in every folder.
+- Sorted by date, newest first.
+- Logging started in December 2026; things finished before that aren't listed.
 
-- Columns: **Date · Year · Title · [extra] · Score**. Date is the day I finished it (YYYY-MM-DD).
-- Sorted by date finished, newest first.
-- Logging started in December 2026; titles finished before that aren't listed.
+### 3. Finished reviews
 
-### 3. Reviews (`3-<verb>-reviews`)
-
-Longer write-ups, only for the titles I want to say more about. One entry per title, in the same order as the summary (date finished, newest first):
+Only for the titles I want to say more about, in the same order as the scores list (date logged, newest first):
 
 ```
 ## YYYY-MM-DD · Title (Year) · score
 
-- **Date:** YYYY-MM-DD   (day I finished it, same as in the summary)
+- **Date:** YYYY-MM-DD   (day I logged it, same as in the scores list)
 - **Title:** ...
 - **Director:** ...        (books: Author · video games: Developer · music: Artist)
 - **Watched:** where, and with whom   (or Read / Played / Listened)
@@ -60,23 +54,10 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 **Review:** what I thought.
 ```
 
-### Extra column per folder
-
-| Folder | Extra column |
-|---|---|
-| `films/`, `series/` | none |
-| `books/` | Author |
-| `video-games/` | Platform |
-| `music/` | Artist (Title is the album) |
-
-A dash (–) marks a value I don't know or haven't given yet.
-
-## YouTube channels (the exception)
-
-[`youtube-channels/`](youtube-channels/) works differently: following a channel isn't about finishing one item, so it has a single file, [`channels.md`](youtube-channels/channels.md), with no dates or scores. One entry per channel, sorted alphabetically:
+YouTube channels use their own entry:
 
 ```
-## [Channel name](channel link)
+## YYYY-MM-DD · [Channel name](channel link)
 
 **Description:** two lines on what the channel is about.
 
@@ -87,6 +68,18 @@ A dash (–) marks a value I don't know or haven't given yet.
 
 **Why I love it:** what I get out of it.
 ```
+
+### Extra column per folder
+
+| Folder | Extra column |
+|---|---|
+| `films/`, `series/` | none |
+| `books/` | Author |
+| `video-games/` | Platform |
+| `music/` | Artist (Title is the album) |
+| `youtube-channels/` | Topic (Title is the channel; no Year) |
+
+A dash (–) marks a value I don't know or haven't given yet.
 
 ## Scoring
 

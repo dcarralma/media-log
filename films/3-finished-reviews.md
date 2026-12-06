@@ -1,6 +1,17 @@
-# Films: Watched Reviews
+# Films: Finished Reviews
 
-Longer write-ups of some of what I've watched, newest first. Scores for everything are in [2-watched-summary.md](2-watched-summary.md).
+Longer write-ups of some of what I've watched, in the same order as [2-finished-scores.md](2-finished-scores.md).
+
+## 2026-12-06 · Happy Together (1997) · 4.5
+
+- **Date:** 2026-12-06
+- **Title:** Happy Together
+- **Director:** Wong Kar-wai
+- **Watched:** At home, with Michelle
+
+**Summary:** Lai Yiu-fai (Tony Leung) and Ho Po-wing (Leslie Cheung), a volatile couple from Hong Kong, travel to Argentina to see the Iguazu Falls, but split up on the way, leaving Fai stranded in Buenos Aires without money to fly home. Working in a tango bar and then a Chinese restaurant kitchen, he befriends Chang (Chang Chen), a young Taiwanese co-worker, while Po-wing keeps drifting back into his life.
+
+**Review:** Wong Kar-wai's Buenos Aires is gorgeous, all grainy, saturated colour and restless camerawork, and the Argentine setting gives the film a displaced, faraway melancholy that suits it perfectly. Its real heart, though, is not the central romance but the tender, easy friendship between Fai and Chang, which is quietly lovely. The cycle of breakups and reunions covers ground Wong has explored before, and his recurring fascination with toxic, self-destructive love is, for me, a less compelling part of his work. But the ending is superb: Fai's visit to Chang's family stall in Taipei is a small, luminous moment of grace that lingers long after the credits.
 
 ## 2026-12-05 · Congo Boy (2026) · 2.5
 
@@ -23,14 +34,3 @@ Longer write-ups of some of what I've watched, newest first. Scores for everythi
 **Summary:** In 1977, under Brazil's military dictatorship, Armando (Wagner Moura), a researcher who crossed powerful people, flees to his native Recife during Carnival under the alias Marcelo. He hides among others on the run while waiting for forged passports to leave the country with his young son.
 
 **Review:** Mendonça Filho's period thriller is a feast for the eyes: its saturated colours and textures make 1970s Recife feel thrillingly alive. Remarkably, for a film set under a dictatorship, its characters radiate warmth and optimism, finding life and humour in the darkest of circumstances. The story is doled out piece by piece, and the slow assembly of the puzzle, laced with surreal flourishes, is a large part of the pleasure, even if it can leave you disoriented along the way. Demanding but richly rewarding.
-
-## 2026-12-03 · Happy Together (1997) · 4.5
-
-- **Date:** 2026-12-03
-- **Title:** Happy Together
-- **Director:** Wong Kar-wai
-- **Watched:** At home, with Michelle
-
-**Summary:** Lai Yiu-fai (Tony Leung) and Ho Po-wing (Leslie Cheung), a volatile couple from Hong Kong, travel to Argentina to see the Iguazu Falls, but split up on the way, leaving Fai stranded in Buenos Aires without money to fly home. Working in a tango bar and then a Chinese restaurant kitchen, he befriends Chang (Chang Chen), a young Taiwanese co-worker, while Po-wing keeps drifting back into his life.
-
-**Review:** Wong Kar-wai's Buenos Aires is gorgeous, all grainy, saturated colour and restless camerawork, and the Argentine setting gives the film a displaced, faraway melancholy that suits it perfectly. Its real heart, though, is not the central romance but the tender, easy friendship between Fai and Chang, which is quietly lovely. The cycle of breakups and reunions covers ground Wong has explored before, and his recurring fascination with toxic, self-destructive love is, for me, a less compelling part of his work. But the ending is superb: Fai's visit to Chang's family stall in Taipei is a small, luminous moment of grace that lingers long after the credits.

@@ -1,8 +1,8 @@
-# YouTube Channels
+# YouTube Channels: Finished Reviews
 
-Channels I follow. Unlike the other folders, there's nothing to finish here, so no dates or scores. One entry per channel, sorted alphabetically.
+Longer write-ups of the channels I follow, in the same order as [2-finished-scores.md](2-finished-scores.md).
 
-## [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon)
+## 2026-12-06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon)
 
 **Description:** Nick Hodges reviews historical films, comparing what's on screen with what really happened.
 Each episode digs into the real events, people and details behind a film, and how much the filmmakers got right.
