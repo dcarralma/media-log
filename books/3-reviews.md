@@ -2,7 +2,7 @@
 
 Longer write-ups of some of what I've read, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
-## 26/12/06 · Dune Messiah (1969) · –
+## 26/12/06 · Dune Messiah (1969) · 2/5
 
 - **Author:** Frank Herbert
 - **Summary:** Twelve years after becoming Emperor, Paul "Muad'Dib" Atreides rules over a galaxy-wide jihad waged in his name that he can no longer control. As he tries to steer the Empire and secure his dynasty, a conspiracy forms around him to bring him down.
