@@ -6,7 +6,7 @@ Longer write-ups of some of what I've read, in the same order as [2-reviews-summ
 
 - **Author:** Frank Herbert
 - **Summary:** Twelve years after becoming Emperor, Paul "Muad'Dib" Atreides rules over a galaxy-wide jihad waged in his name that he can no longer control. As he tries to steer the Empire and secure his dynasty, a conspiracy forms around him to bring him down.
-- **Review:** A step down from its predecessor. Herbert piles scheme upon counter-scheme until the plotting becomes convoluted to the point of absurdity, and the web of conspiracies and subplots feels needlessly complicated rather than intricate. Instead of tension, it produces confusion: it is easy to lose the thread entirely, and with it any reason to care where it leads.
+- **Review:** A step down from its predecessor. Herbert piles scheme upon counter-scheme until the plotting becomes convoluted to the point of absurdity, and the web of conspiracies and subplots feels needlessly complicated rather than intricate. At its centre, Paul's prescience drains the story of stakes: he keeps making baffling choices that the reader is simply asked to accept because he has seen the future and the alternative would be worse, which leaves him remote, unrelatable and impossible to judge. Instead of tension, the novel produces confusion: it is easy to lose the thread entirely, and with it any reason to care where it leads.
 
 ## 26/12/06 · Dune (1965) · 2.5/5
 
