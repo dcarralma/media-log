@@ -1,10 +1,8 @@
 # media-log
 
-My personal log of films, series, books, games and music: what I've finished, how I rated it, and what's next.
+My personal log of films, series, books, games and music: what I want to get to, what I've finished, how I rated it, and what I thought.
 
-## Structure
-
-One folder per medium:
+## Folders
 
 | Folder | What's in it |
 |---|---|
@@ -14,9 +12,11 @@ One folder per medium:
 | [`games/`](games/) | Video games |
 | [`music/`](music/) | Albums and music |
 
-Each folder holds three files, numbered so they sort the same everywhere: a list of what's next, a short summary of what I've finished (just the scores), and longer reviews of those.
+## Files in each folder
 
-| Folder | 1. Next | 2. Summary | 3. Reviews |
+Every folder has the same three files, numbered so they sort in the same order:
+
+| Folder | 1. To do | 2. Summary | 3. Reviews |
 |---|---|---|---|
 | `films/` | [`1-to-watch.md`](films/1-to-watch.md) | [`2-watched-summary.md`](films/2-watched-summary.md) | [`3-watched-reviews.md`](films/3-watched-reviews.md) |
 | `series/` | [`1-to-watch.md`](series/1-to-watch.md) | [`2-watched-summary.md`](series/2-watched-summary.md) | [`3-watched-reviews.md`](series/3-watched-reviews.md) |
@@ -24,7 +24,36 @@ Each folder holds three files, numbered so they sort the same everywhere: a list
 | `games/` | [`1-to-play.md`](games/1-to-play.md) | [`2-played-summary.md`](games/2-played-summary.md) | [`3-played-reviews.md`](games/3-played-reviews.md) |
 | `music/` | [`1-to-listen.md`](music/1-to-listen.md) | [`2-listened-summary.md`](music/2-listened-summary.md) | [`3-listened-reviews.md`](music/3-listened-reviews.md) |
 
-Lists are simple markdown tables. Summary lists have a Date column and are sorted by the date I finished each title, newest first; to-do lists are sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
+### 1. To do
+
+Things I want to watch, read, play or listen to, and where the idea came from.
+
+- Columns: **Year · Title · Recommended by** (books add Author, games Platform, music Artist).
+- Sorted by year, newest first.
+
+### 2. Summary
+
+A short list of everything I've finished, with just the score.
+
+- Columns: **Date · Year · Title · Score** (books add Author, games Platform, music Artist). Date is when I finished it.
+- Sorted by date, newest first. Logging starts on 2026-12-05.
+
+### 3. Reviews
+
+Longer write-ups, only for the titles I want to say more about. One entry per title, newest first:
+
+```
+## Title (Year) · score
+
+- **Title:** ...
+- **Director:** ...   (or Author, Developer, Artist)
+- **Reviewed:** YYYY-MM-DD
+- **Watched:** where, and with whom
+
+**Summary:** two sentences on what it's about.
+
+**Review:** what I thought.
+```
 
 ## Scoring
 
@@ -36,4 +65,4 @@ Lists are simple markdown tables. Summary lists have a Date column and are sorte
 | 2 | Fine |
 | 1 | Didn't like |
 
-Half points are allowed (for example 2.5). A dash (–) means not scored yet.
+Half points are allowed (for example 2.5).
