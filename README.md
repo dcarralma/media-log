@@ -73,10 +73,22 @@ A dash (–) marks a value I don't know or haven't given yet.
 
 ## YouTube channels (the exception)
 
-[`youtube-channels/`](youtube-channels/) works differently: following a channel isn't about finishing one item, so it has a single file, [`channels.md`](youtube-channels/channels.md), with no dates or scores.
+[`youtube-channels/`](youtube-channels/) works differently: following a channel isn't about finishing one item, so it has a single file, [`channels.md`](youtube-channels/channels.md), with no dates or scores. One entry per channel, sorted alphabetically:
 
-- Columns: **Channel · Topic · Why I follow it**
-- Sorted alphabetically.
+```
+## Channel name
+
+**Description:** two lines on what the channel is about.
+
+**Best videos:**
+1. [Video title](link)
+2. [Video title](link)
+3. [Video title](link)
+
+**Why I love it:** what I get out of it.
+
+Channel: link
+```
 
 ## Scoring
 
