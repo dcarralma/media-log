@@ -18,12 +18,14 @@ There's one folder per medium, and every folder has the same three files:
 | [`youtube-channels/`](youtube-channels/) | [`1-backlog.md`](youtube-channels/1-backlog.md) | [`2-reviews-summary.md`](youtube-channels/2-reviews-summary.md) | [`3-reviews.md`](youtube-channels/3-reviews.md) |
 
 - **`1-backlog.md`**: what I want to get to next, and who or what recommended it.
-- **`2-reviews-summary.md`**: everything I've finished, with its score.
-- **`3-reviews.md`**: longer write-ups of the titles I want to say more about.
+- **`2-reviews-summary.md`**: a one-line summary of each review in `3-reviews.md` (date, title, creator, year and score).
+- **`3-reviews.md`**: the full reviews.
+
+Files 2 and 3 always correspond: every row in the reviews summary has a matching entry in the reviews file, in the same order.
 
 Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
 
-"Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel. When I finish something, it moves from the backlog to the reviews summary, and optionally gets a review.
+"Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel. When I finish something, it moves from the backlog into both files: a row in the reviews summary and a full entry in the reviews.
 
 ## 1. Backlog
 
@@ -44,7 +46,7 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ## 3. Reviews
 
-Same order as the reviews summary (date, newest first). Each entry is a heading plus one bulleted list:
+One entry per row of the reviews summary, in the same order (date, newest first). Each entry is a heading plus one bulleted list:
 
 ```
 ## YY/MM/DD · Title (Year) · score/5
