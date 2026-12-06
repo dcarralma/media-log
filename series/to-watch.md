@@ -1,4 +1,4 @@
-# TV Shows: To Watch
+# Series: To Watch
 
 Sorted by year, newest first.
 
