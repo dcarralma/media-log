@@ -27,13 +27,13 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 1. Backlog
 
-- Columns: **Year · Title · Creator · Recommended by** (same in every folder)
-- Sorted by year of release, newest first.
+- Columns: **Year · Title · [extra] · Recommended by**
+- Sorted by year of release, newest first (YouTube channels: alphabetically, with no Year column).
 - When I finish something, it moves from here to the reviews summary.
 
 ### 2. Reviews summary
 
-- Columns: **Date · Year · Title · Creator · Score** (same in every folder). Date is the day I logged it (YYYY-MM-DD), the same in every folder.
+- Columns: **Date · Year · Title · [extra] · Score**. Date is the day I logged it (YYYY-MM-DD), the same in every folder.
 - Sorted by date, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
@@ -69,16 +69,15 @@ YouTube channels use their own entry:
 **Review:** what I think of it.
 ```
 
-### What "Creator" and "Year" mean per folder
+### Extra column per folder
 
-| Folder | Creator | Year |
-|---|---|---|
-| `films/` | Director | Release year |
-| `series/` | Creator / showrunner | First aired |
-| `books/` | Author | Published |
-| `video-games/` | Developer / studio | Released |
-| `music/` | Artist (Title is the album) | Released |
-| `youtube-channels/` | Host | Channel launched |
+| Folder | Extra column |
+|---|---|
+| `films/`, `series/` | none |
+| `books/` | Author |
+| `video-games/` | Platform |
+| `music/` | Artist (Title is the album) |
+| `youtube-channels/` | Topic (Title is the channel; no Year) |
 
 A dash (–) marks a value I don't know or haven't given yet.
 
