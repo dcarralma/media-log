@@ -12,6 +12,6 @@ Each episode digs into the real events, people and details behind a film, and ho
 2. [History Buffs: Waterloo](https://www.youtube.com/watch?v=sWKk5Sy0JT8)
 3. [History Buffs: Zulu](https://www.youtube.com/watch?v=VygWpmwBO8M)
 
-**Why I love it:** It sits right where my two passions meet: film and history. What I like most is that the host isn't a stickler for accuracy: he accepts that a good cinematic choice can be worth a little lost precision, and judges films on both counts. And the films he picks are almost always ones I love.
+**Why I love it:** History Buffs occupies a rare space where film criticism and historical analysis meet. Its strength lies in a pragmatic approach to accuracy: rather than penalising every liberty, the host weighs historical fidelity against cinematic craft, recognising when a departure from the record serves the drama. The films it covers are consistently well chosen, making it as valuable a source of recommendations as of insight.
 
 Channel: [youtube.com/c/HistoryBuffsLondon](https://www.youtube.com/c/HistoryBuffsLondon)
