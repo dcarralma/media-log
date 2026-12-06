@@ -1,0 +1,8 @@
+# Films: Watched
+
+Sorted by date finished, newest first. Scoring is explained in the [README](../README.md#scoring). Longer thoughts are in [reviews.md](reviews.md).
+
+| Date | Year | Title | Score |
+|---|---|---|---|
+| 2026-12-05 | 2026 | Congo Boy | 2.5 |
+| 2026-12-05 | 2025 | The Secret Agent (O Agente Secreto) | 4 |
