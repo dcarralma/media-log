@@ -4,4 +4,4 @@ Everything I've read, with its score ([scoring](../README.md#scoring)). Sorted b
 
 | Date     | Title             | Author            | Year | Score |
 | -------- | ----------------- | ----------------- | ---- | ----- |
-| 26/12/06 | Semley's Necklace | Ursula K. Le Guin | 1964 | –     |
+| 26/12/06 | Semley's Necklace | Ursula K. Le Guin | 1964 | 3.5/5 |
