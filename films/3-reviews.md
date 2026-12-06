@@ -1,6 +1,6 @@
-# Films: Finished Reviews
+# Films: Reviews
 
-Longer write-ups of some of what I've watched, in the same order as [2-finished-scores.md](2-finished-scores.md).
+Longer write-ups of some of what I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
 ## 2026-12-06 · Happy Together (1997) · 4.5
 

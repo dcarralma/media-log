@@ -20,31 +20,31 @@ Every folder has the same three files:
 | File | What's in it |
 |---|---|
 | `1-backlog.md` | Backlog: what I want to get to next |
-| `2-finished-scores.md` | What I've finished, with a score |
-| `3-finished-reviews.md` | Longer write-ups of some of what I've finished |
+| `2-reviews-summary.md` | What I've finished, with a score |
+| `3-reviews.md` | Longer write-ups of some of what I've finished |
 
-Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Finished Scores`), one intro line, then its content. "Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel.
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`), one intro line, then its content. "Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel.
 
 ### 1. Backlog
 
 - Columns: **Year · Title · [extra] · Recommended by**
 - Sorted by year of release, newest first (YouTube channels: alphabetically, with no Year column).
-- When I finish something, it moves from here to the scores list.
+- When I finish something, it moves from here to the reviews summary.
 
-### 2. Finished scores
+### 2. Reviews summary
 
 - Columns: **Date · Year · Title · [extra] · Score**. Date is the day I logged it (YYYY-MM-DD), the same in every folder.
 - Sorted by date, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
-### 3. Finished reviews
+### 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the scores list (date logged, newest first):
+Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first):
 
 ```
 ## YYYY-MM-DD · Title (Year) · score
 
-- **Date:** YYYY-MM-DD   (day I logged it, same as in the scores list)
+- **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
 - **Title:** ...
 - **Director:** ...        (books: Author · video games: Developer · music: Artist)
 - **Watched:** where, and with whom   (or Read / Played / Listened)

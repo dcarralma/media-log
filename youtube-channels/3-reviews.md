@@ -1,6 +1,6 @@
-# YouTube Channels: Finished Reviews
+# YouTube Channels: Reviews
 
-Longer write-ups of the channels I follow, in the same order as [2-finished-scores.md](2-finished-scores.md).
+Longer write-ups of the channels I follow, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
 ## 2026-12-06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon)
 
