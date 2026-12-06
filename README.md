@@ -1,5 +1,7 @@
 # media-log
 
+> **AI disclosure:** this repository is written and maintained almost entirely with AI. See [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
+
 My personal log of films, series, books, video games, music and YouTube channels: what I want to get to, what I've finished, how I rated it, and what I thought.
 
 ## Folders and files
@@ -87,7 +89,3 @@ The "Creator" column (and the matching review bullet) is named per medium:
 | 1     | Didn't like       |
 
 Half points are allowed (for example 2.5).
-
-## AI disclosure
-
-This repository is written and maintained almost entirely with AI (Claude). I don't edit the files directly: I share what I've watched, read, played or listened to, along with my opinions and scores, and the AI turns them into these lists and reviews.
