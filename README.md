@@ -27,8 +27,8 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 1. Backlog
 
-- Columns: **Year · Title · [extra] · Recommended by**
-- Sorted by year of release, newest first (YouTube channels: alphabetically, with no Year column).
+- Columns: **Year · Title · Creator · Recommended by**, the same in every folder. The Creator column is named per medium: Director (films), Creator (series), Author (books), Developer (video games), Artist (music), Host (YouTube channels).
+- Sorted by year of release, newest first (for channels, the year the channel launched).
 - When I finish something, it moves from here to the reviews summary.
 
 ### 2. Reviews summary
@@ -69,7 +69,7 @@ YouTube channels use their own entry:
 **Review:** what I think of it.
 ```
 
-### Extra column per folder
+### Extra column in the reviews summary
 
 | Folder | Extra column |
 |---|---|
