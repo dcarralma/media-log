@@ -15,7 +15,7 @@ My personal log of films, series, books, video games, music and YouTube channels
 
 ## Files in each folder
 
-Every folder has the same three files. The backlog and the reviews summary have exactly the same structure in every folder; the reviews can differ a little by medium.
+Every folder has the same three files. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
 
 | File | What's in it |
 |---|---|
@@ -39,39 +39,22 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Films, series, books, video games and music use this entry:
+Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading plus one bulleted list, in this order:
 
 ```
 ## YYYY-MM-DD · Title (Year) · score
 
 - **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
 - **Title:** ...
-- **Director:** ...        (named per medium, see below)
-- **Watched:** where, and with whom   (books: Read · video games: Played · music: Listened)
-
-**Summary:** two sentences on what it's about.
-
-**Review:** what I thought.
+- **Director:** ...      (named per medium, see below)
+- **Summary:** two sentences on what it's about.
+- **Review:** what I thought.
 ```
 
-YouTube channels use a variant: the channel is linked in the heading, there's no "Watched" line, and a list of best videos comes before the review:
+Two folders add one extra bullet:
 
-```
-## YYYY-MM-DD · [Channel name](channel link) · score
-
-- **Date:** YYYY-MM-DD   (day I logged it)
-- **Title:** Channel name
-- **Host:** ...
-
-**Summary:** two sentences on what the channel is about.
-
-**Best videos:**
-1. [Video title](link)
-2. [Video title](link)
-3. [Video title](link)
-
-**Review:** what I think of it.
-```
+- **Films** add **Watched** (where I watched it, and with whom) right after Director.
+- **YouTube channels** add **Top 3 videos** (a nested list of links) right before Review, and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score`.
 
 ### Creator column per folder
 
