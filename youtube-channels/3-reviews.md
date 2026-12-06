@@ -4,8 +4,11 @@ Longer write-ups of the channels I follow, in the same order as [2-reviews-summa
 
 ## 2026-12-06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon) · 4
 
-**Description:** Nick Hodges reviews historical films, comparing what's on screen with what really happened.
-Each episode digs into the real events, people and details behind a film, and how much the filmmakers got right.
+- **Date:** 2026-12-06
+- **Title:** History Buffs
+- **Host:** Nick Hodges
+
+**Summary:** Nick Hodges reviews historical films, comparing what's on screen with what really happened. Each episode digs into the real events, people and details behind a film, and how much the filmmakers got right.
 
 **Best videos:**
 1. [History Buffs: Master and Commander](https://www.youtube.com/watch?v=_Iwea41ua0Y)

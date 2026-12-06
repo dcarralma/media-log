@@ -27,13 +27,13 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 1. Backlog
 
-- Columns: **Year · Title · Creator · Recommended by**, the same in every folder. The Creator column is named per medium: Director (films), Creator (series), Author (books), Developer (video games), Artist (music), Host (YouTube channels).
+- Columns: **Year · Title · Creator · Recommended by**, the same in every folder (Creator is named per medium, see below).
 - Sorted by year of release, newest first (for channels, the year the channel launched).
 - When I finish something, it moves from here to the reviews summary.
 
 ### 2. Reviews summary
 
-- Columns: **Date · Year · Title · [extra] · Score**. Date is the day I logged it (YYYY-MM-DD), the same in every folder.
+- Columns: **Date · Year · Title · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD), the same in every folder.
 - Sorted by date, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
@@ -46,7 +46,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 
 - **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
 - **Title:** ...
-- **Director:** ...        (books: Author · video games: Developer · music: Artist)
+- **Director:** ...        (named per medium, see below)
 - **Watched:** where, and with whom   (or Read / Played / Listened)
 
 **Summary:** two sentences on what it's about.
@@ -54,12 +54,16 @@ Only for the titles I want to say more about, in the same order as the reviews s
 **Review:** what I thought.
 ```
 
-YouTube channels use their own entry:
+YouTube channels use the same entry, with the channel linked in the heading, **Host** as the creator, and a list of best videos:
 
 ```
 ## YYYY-MM-DD · [Channel name](channel link) · score
 
-**Description:** two lines on what the channel is about.
+- **Date:** YYYY-MM-DD
+- **Title:** Channel name
+- **Host:** ...
+
+**Summary:** two sentences on what the channel is about.
 
 **Best videos:**
 1. [Video title](link)
@@ -69,15 +73,16 @@ YouTube channels use their own entry:
 **Review:** what I think of it.
 ```
 
-### Extra column in the reviews summary
+### Creator column per folder
 
-| Folder | Extra column |
-|---|---|
-| `films/`, `series/` | none |
-| `books/` | Author |
-| `video-games/` | Platform |
-| `music/` | Artist (Title is the album) |
-| `youtube-channels/` | Topic (Title is the channel; no Year) |
+| Folder | Creator column | Year means |
+|---|---|---|
+| `films/` | Director | Release year |
+| `series/` | Creator | First aired |
+| `books/` | Author | Published |
+| `video-games/` | Developer | Released |
+| `music/` | Artist (Title is the album) | Released |
+| `youtube-channels/` | Host | Channel launched |
 
 A dash (–) marks a value I don't know or haven't given yet.
 
