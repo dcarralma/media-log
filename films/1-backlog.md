@@ -2,9 +2,9 @@
 
 What I want to watch next, and who or what recommended it. Sorted by year, newest first. Finished titles move to [2-reviews-summary.md](2-reviews-summary.md).
 
-| Year | Title | Director | Recommended by |
+| Title | Year | Director | Recommended by |
 |---|---|---|---|
-| 2026 | Wild Horse Nine | Martin McDonagh | Monica and Emre |
-| 1995 | Fallen Angels | Wong Kar-wai | Claude (Wong Kar-wai recommendations) |
-| 1977 | The Duellists | Ridley Scott | History Buffs (YouTube channel) |
-| 1964 | Zulu | Cy Endfield | History Buffs (YouTube channel) |
+| Wild Horse Nine | 2026 | Martin McDonagh | Monica and Emre |
+| Fallen Angels | 1995 | Wong Kar-wai | Claude (Wong Kar-wai recommendations) |
+| The Duellists | 1977 | Ridley Scott | History Buffs (YouTube channel) |
+| Zulu | 1964 | Cy Endfield | History Buffs (YouTube channel) |

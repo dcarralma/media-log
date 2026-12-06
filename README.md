@@ -27,7 +27,7 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 1. Backlog
 
-- Columns: **Year · Title · Creator · Recommended by**, the same in every folder (Creator is named per medium, see below).
+- Columns: **Title · Year · Creator · Recommended by**, the same in every folder (Creator is named per medium, see below).
 - Sorted by year of release, newest first (for channels, the year the channel launched).
 - When I finish something, it moves from here to the reviews summary.
 
