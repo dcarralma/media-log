@@ -51,10 +51,10 @@ Only for the titles I want to say more about, in the same order as the reviews s
 - **Review:** what I thought.
 ```
 
-Two folders add one extra bullet:
+Two folders add one extra bullet at the end, after Review:
 
-- **Films** add **Watched** (where I watched it, and with whom) right after Director.
-- **YouTube channels** add **Top 3 videos** (a nested list of links) right before Review, and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score`.
+- **Films** add **Watched** (where I watched it, and with whom).
+- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score`.
 
 ### Creator column per folder
 
