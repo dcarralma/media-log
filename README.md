@@ -51,7 +51,7 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 
 - **Title:** ...
 - **Director:** ...        (books: Author · video games: Developer · music: Artist)
-- **Reviewed:** YYYY-MM-DD
+- **Date:** YYYY-MM-DD   (day I finished it, same as in the summary)
 - **Watched:** where, and with whom   (or Read / Played / Listened)
 
 **Summary:** two sentences on what it's about.
