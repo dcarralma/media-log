@@ -19,13 +19,13 @@ Every folder has the same three files:
 
 | File | What's in it |
 |---|---|
-| `1-up-next.md` | What I want to get to next |
+| `1-backlog.md` | Backlog: what I want to get to next |
 | `2-finished-scores.md` | What I've finished, with a score |
 | `3-finished-reviews.md` | Longer write-ups of some of what I've finished |
 
 Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Finished Scores`), one intro line, then its content. "Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel.
 
-### 1. Up next
+### 1. Backlog
 
 - Columns: **Year · Title · [extra] · Recommended by**
 - Sorted by year of release, newest first (YouTube channels: alphabetically, with no Year column).
