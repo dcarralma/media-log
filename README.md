@@ -47,11 +47,11 @@ Everything I've finished, with just the score. `<verb>` is watched, read, played
 Longer write-ups, only for the titles I want to say more about. One entry per title, in the same order as the summary (date finished, newest first):
 
 ```
-## Title (Year) · score
+## YYYY-MM-DD · Title (Year) · score
 
+- **Date:** YYYY-MM-DD   (day I finished it, same as in the summary)
 - **Title:** ...
 - **Director:** ...        (books: Author · video games: Developer · music: Artist)
-- **Date:** YYYY-MM-DD   (day I finished it, same as in the summary)
 - **Watched:** where, and with whom   (or Read / Played / Listened)
 
 **Summary:** two sentences on what it's about.
