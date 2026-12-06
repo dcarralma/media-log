@@ -57,7 +57,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 YouTube channels use their own entry:
 
 ```
-## YYYY-MM-DD · [Channel name](channel link)
+## YYYY-MM-DD · [Channel name](channel link) · score
 
 **Description:** two lines on what the channel is about.
 

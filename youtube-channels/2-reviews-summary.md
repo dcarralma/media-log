@@ -4,4 +4,4 @@ Channels I follow, with a score ([scoring](../README.md#scoring)). Sorted by dat
 
 | Date | Channel | Topic | Score |
 |---|---|---|---|
-| 2026-12-06 | History Buffs | Historical films, reviewed for accuracy | – |
+| 2026-12-06 | History Buffs | Historical films, reviewed for accuracy | 4 |
