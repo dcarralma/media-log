@@ -50,9 +50,10 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 One entry per row of the reviews summary, in the same order (review date, newest first). Each entry is a heading plus one bulleted list:
 
 ```
-## YY/MM/DD · Title (Year) · score/5
+## YY/MM/DD · Title · score/5
 
 - **Director:** ...      (named per medium, see below)
+- **Year:** ...          (meaning per medium, see below)
 - **Summary:** two sentences on what it's about.
 - **Review:** what I thought.
 ```
@@ -60,7 +61,7 @@ One entry per row of the reviews summary, in the same order (review date, newest
 Two folders add one bullet at the end, after Review:
 
 - **Films:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
-- **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) (Year) · score/5`.
+- **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) · score/5`.
 
 ## Creator and Year per folder
 
