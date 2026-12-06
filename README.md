@@ -15,7 +15,7 @@ My personal log of films, series, books, video games, music and YouTube channels
 
 ## Files in each folder
 
-Every folder has the same three files:
+Every folder has the same three files. The backlog and the reviews summary have exactly the same structure in every folder; the reviews can differ a little by medium.
 
 | File | What's in it |
 |---|---|
@@ -33,13 +33,13 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 2. Reviews summary
 
-- Columns: **Date · Year · Title · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD), the same in every folder.
-- Sorted by date, newest first.
+- Columns: **Date · Year · Title · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD).
+- Sorted by date logged, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
 ### 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first):
+Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Films, series, books, video games and music use this entry:
 
 ```
 ## YYYY-MM-DD · Title (Year) · score
@@ -47,19 +47,19 @@ Only for the titles I want to say more about, in the same order as the reviews s
 - **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
 - **Title:** ...
 - **Director:** ...        (named per medium, see below)
-- **Watched:** where, and with whom   (or Read / Played / Listened)
+- **Watched:** where, and with whom   (books: Read · video games: Played · music: Listened)
 
 **Summary:** two sentences on what it's about.
 
 **Review:** what I thought.
 ```
 
-YouTube channels use the same entry, with the channel linked in the heading, **Host** as the creator, and a list of best videos:
+YouTube channels use a variant: the channel is linked in the heading, there's no "Watched" line, and a list of best videos comes before the review:
 
 ```
 ## YYYY-MM-DD · [Channel name](channel link) · score
 
-- **Date:** YYYY-MM-DD
+- **Date:** YYYY-MM-DD   (day I logged it)
 - **Title:** Channel name
 - **Host:** ...
 
