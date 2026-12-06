@@ -36,9 +36,9 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 | Date | Title | Creator | Year | Score |
 | ---- | ----- | ------- | ---- | ----- |
 
-- Date is the day I logged it.
+- Date is the day I logged it (or, for something added later, the day I finished it).
 - Sorted by date, newest first.
-- Logging started in December 2026; things finished before that aren't listed.
+- Logging started in late 2026; older things are only listed when I add them on purpose.
 
 ## 3. Reviews
 
