@@ -18,6 +18,6 @@ Longer thoughts on what I've watched, newest first. Scores live in [watched.md](
 - **Director:** Kleber Mendonça Filho
 - **Reviewed:** 2026-12-05
 
-**Summary:** Brazil, 1977, under the military dictatorship. Armando (Wagner Moura), a former university researcher from São Paulo who crossed powerful people trying to grab his research funds, flees to his native Recife during Carnival under the alias Marcelo. He hides among other people on the run while waiting for forged passports so he can leave the country with his young son, who lives with his late wife's parents. Around him run parallel threads: hitmen on his trail, a police chief investigating a human leg found inside a shark, and a present-day student piecing the story together from old cassette tapes.
+**Summary:** Brazil, 1977, under the military dictatorship. Armando (Wagner Moura), a former university researcher from São Paulo who crossed powerful people trying to grab his research funds, flees to his native Recife during Carnival under the alias Marcelo. He hides among other people on the run while waiting for forged passports so he can leave the country with his young son, who lives with his late wife's parents. Around him run parallel threads: a pair of hitmen disposing of a body, a police chief investigating a human leg found inside a shark, and a present-day student piecing the story together from old cassette tapes.
 
 **My take:** Confusing and surreal.
