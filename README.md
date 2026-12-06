@@ -40,11 +40,11 @@ Everything I've finished, with just the score. `<verb>` is watched, read, played
 
 - Columns: **Date · Year · Title · [extra] · Score**. Date is the day I finished it (YYYY-MM-DD).
 - Sorted by date finished, newest first.
-- Logging starts on 2026-12-05; older titles aren't listed.
+- Logging started in December 2026; titles finished before that aren't listed.
 
 ### 3. Reviews (`3-<verb>-reviews`)
 
-Longer write-ups, only for the titles I want to say more about. One entry per title, newest first:
+Longer write-ups, only for the titles I want to say more about. One entry per title, in the same order as the summary (date finished, newest first):
 
 ```
 ## Title (Year) · score
