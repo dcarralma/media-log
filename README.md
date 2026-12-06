@@ -27,13 +27,13 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 1. Backlog
 
-- Columns: **Title · Year · Creator · Recommended by**, the same in every folder (Creator is named per medium, see below).
+- Columns: **Title · Creator · Year · Recommended by**, the same in every folder (Creator is named per medium, see below).
 - Sorted by year of release, newest first (for channels, the year the channel launched).
 - When I finish something, it moves from here to the reviews summary.
 
 ### 2. Reviews summary
 
-- Columns: **Date · Title · Year · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YY/MM/DD).
+- Columns: **Date · Title · Creator · Year · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YY/MM/DD).
 - Sorted by date logged, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
