@@ -1,6 +1,6 @@
 # media-log
 
-My personal log of films, series, books, video games and music: what I want to get to, what I've finished, how I rated it, and what I thought.
+My personal log of films, series, books, video games, music and YouTube channels: what I want to get to, what I've finished, how I rated it, and what I thought.
 
 ## Folders
 
@@ -11,10 +11,11 @@ My personal log of films, series, books, video games and music: what I want to g
 | [`books/`](books/) | Books |
 | [`video-games/`](video-games/) | Video games |
 | [`music/`](music/) | Albums and music |
+| [`youtube-channels/`](youtube-channels/) | YouTube channels I follow (the exception, see below) |
 
 ## Files in each folder
 
-Every folder has the same three files, numbered so they sort in the same order:
+Every folder except `youtube-channels/` has the same three files, numbered so they sort in the same order:
 
 | Folder | 1. To do | 2. Summary | 3. Reviews |
 |---|---|---|---|
@@ -69,6 +70,13 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 | `music/` | Artist (Title is the album) |
 
 A dash (–) marks a value I don't know or haven't given yet.
+
+## YouTube channels (the exception)
+
+[`youtube-channels/`](youtube-channels/) works differently: following a channel isn't about finishing one item, so it has a single file, [`channels.md`](youtube-channels/channels.md), with no dates or scores.
+
+- Columns: **Channel · Topic · Why I follow it**
+- Sorted alphabetically.
 
 ## Scoring
 
