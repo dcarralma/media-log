@@ -2,7 +2,7 @@
 
 > **AI disclosure:** this repository is written and maintained almost entirely with AI. See [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
 
-My personal log of films, series, books, video games, music and YouTube channels: what I want to get to, what I've finished, how I rated it, and what I thought.
+My personal log of films, series, books, video games, music, YouTube channels and podcasts: what I want to get to, what I've finished, how I rated it, and what I thought.
 
 ## Folders and files
 
@@ -16,6 +16,7 @@ There's one folder per medium, and every folder has the same three files:
 | [`video-games/`](video-games/)           | [`1-backlog.md`](video-games/1-backlog.md)      | [`2-reviews-summary.md`](video-games/2-reviews-summary.md)      | [`3-reviews.md`](video-games/3-reviews.md)      |
 | [`music/`](music/)                       | [`1-backlog.md`](music/1-backlog.md)            | [`2-reviews-summary.md`](music/2-reviews-summary.md)            | [`3-reviews.md`](music/3-reviews.md)            |
 | [`youtube-channels/`](youtube-channels/) | [`1-backlog.md`](youtube-channels/1-backlog.md) | [`2-reviews-summary.md`](youtube-channels/2-reviews-summary.md) | [`3-reviews.md`](youtube-channels/3-reviews.md) |
+| [`podcasts/`](podcasts/)                 | [`1-backlog.md`](podcasts/1-backlog.md)         | [`2-reviews-summary.md`](podcasts/2-reviews-summary.md)         | [`3-reviews.md`](podcasts/3-reviews.md)         |
 
 - **`1-backlog.md`**: what I want to get to next, and who or what recommended it.
 - **`2-reviews-summary.md`**: a one-line summary of each review in `3-reviews.md` (date, title, creator, year and score).
@@ -25,7 +26,7 @@ Files 2 and 3 always correspond: every row in the reviews summary has a matching
 
 Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
 
-"Finished" means watched, read, played or listened to; for YouTube channels, it means I follow the channel. When I finish something, it moves from the backlog into both files: a row in the reviews summary and a full entry in the reviews.
+"Finished" means watched, read, played or listened to; for YouTube channels and podcasts, it means I follow it. When I finish something, it moves from the backlog into both files: a row in the reviews summary and a full entry in the reviews.
 
 ## 1. Backlog
 
@@ -75,6 +76,7 @@ The "Creator" column (and the matching review bullet) is named per medium:
 | `video-games/`      | Developer                   | Released         |
 | `music/`            | Artist (Title is the album) | Released         |
 | `youtube-channels/` | Host                        | Channel launched |
+| `podcasts/`         | Host                        | Podcast launched |
 
 ## Formats
 
