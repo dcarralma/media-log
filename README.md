@@ -22,7 +22,7 @@ Each folder holds three files: a short list of what I've finished (just the scor
 | `games/` | [`played.md`](games/played.md) | [`reviews.md`](games/reviews.md) | [`to-play.md`](games/to-play.md) |
 | `music/` | [`listened.md`](music/listened.md) | [`reviews.md`](music/reviews.md) | [`to-listen.md`](music/to-listen.md) |
 
-Lists are simple markdown tables, sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
+Lists are simple markdown tables. Finished lists (watched, read, played, listened) have a Date column and are sorted by the date I finished each title, newest first; to-do lists are sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
 
 ## Scoring
 
