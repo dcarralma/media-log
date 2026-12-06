@@ -76,7 +76,7 @@ A dash (–) marks a value I don't know or haven't given yet.
 [`youtube-channels/`](youtube-channels/) works differently: following a channel isn't about finishing one item, so it has a single file, [`channels.md`](youtube-channels/channels.md), with no dates or scores. One entry per channel, sorted alphabetically:
 
 ```
-## Channel name
+## [Channel name](channel link)
 
 **Description:** two lines on what the channel is about.
 
@@ -86,8 +86,6 @@ A dash (–) marks a value I don't know or haven't given yet.
 3. [Video title](link)
 
 **Why I love it:** what I get out of it.
-
-Channel: link
 ```
 
 ## Scoring
