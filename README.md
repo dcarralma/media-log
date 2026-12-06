@@ -14,17 +14,17 @@ One folder per medium:
 | [`games/`](games/) | Video games |
 | [`music/`](music/) | Albums and music |
 
-Each folder holds three files: a short list of what I've finished (just the scores), longer reviews of those, and a list of what's next.
+Each folder holds three files, numbered so they sort the same everywhere: a list of what's next, a short summary of what I've finished (just the scores), and longer reviews of those.
 
-| Folder | Finished | Reviews | Next |
+| Folder | 1. Next | 2. Summary | 3. Reviews |
 |---|---|---|---|
-| `films/` | [`watched-summary.md`](films/watched-summary.md) | [`watched-reviews.md`](films/watched-reviews.md) | [`to-watch.md`](films/to-watch.md) |
-| `series/` | [`watched-summary.md`](series/watched-summary.md) | [`watched-reviews.md`](series/watched-reviews.md) | [`to-watch.md`](series/to-watch.md) |
-| `books/` | [`read-summary.md`](books/read-summary.md) | [`read-reviews.md`](books/read-reviews.md) | [`to-read.md`](books/to-read.md) |
-| `games/` | [`played-summary.md`](games/played-summary.md) | [`played-reviews.md`](games/played-reviews.md) | [`to-play.md`](games/to-play.md) |
-| `music/` | [`listened-summary.md`](music/listened-summary.md) | [`listened-reviews.md`](music/listened-reviews.md) | [`to-listen.md`](music/to-listen.md) |
+| `films/` | [`1-to-watch.md`](films/1-to-watch.md) | [`2-watched-summary.md`](films/2-watched-summary.md) | [`3-watched-reviews.md`](films/3-watched-reviews.md) |
+| `series/` | [`1-to-watch.md`](series/1-to-watch.md) | [`2-watched-summary.md`](series/2-watched-summary.md) | [`3-watched-reviews.md`](series/3-watched-reviews.md) |
+| `books/` | [`1-to-read.md`](books/1-to-read.md) | [`2-read-summary.md`](books/2-read-summary.md) | [`3-read-reviews.md`](books/3-read-reviews.md) |
+| `games/` | [`1-to-play.md`](games/1-to-play.md) | [`2-played-summary.md`](games/2-played-summary.md) | [`3-played-reviews.md`](games/3-played-reviews.md) |
+| `music/` | [`1-to-listen.md`](music/1-to-listen.md) | [`2-listened-summary.md`](music/2-listened-summary.md) | [`3-listened-reviews.md`](music/3-listened-reviews.md) |
 
-Lists are simple markdown tables. Summary lists (watched-summary, read-summary, played-summary, listened-summary) have a Date column and are sorted by the date I finished each title, newest first; to-do lists are sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
+Lists are simple markdown tables. Summary lists have a Date column and are sorted by the date I finished each title, newest first; to-do lists are sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
 
 ## Scoring
 

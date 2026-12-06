@@ -1,6 +1,6 @@
 # Films: Reviews
 
-Longer thoughts on what I've watched, newest first. Scores live in [watched-summary.md](watched-summary.md).
+Longer thoughts on what I've watched, newest first. Scores live in [2-watched-summary.md](2-watched-summary.md).
 
 ## Congo Boy (2026) · 2.5
 
