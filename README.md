@@ -6,13 +6,13 @@ My personal log of films, series, books, video games, music and YouTube channels
 
 There's one folder per medium, and every folder has the same three files:
 
-| Folder | Backlog | Reviews summary | Reviews |
-|---|---|---|---|
-| [`films/`](films/) | [`1-backlog.md`](films/1-backlog.md) | [`2-reviews-summary.md`](films/2-reviews-summary.md) | [`3-reviews.md`](films/3-reviews.md) |
-| [`series/`](series/) | [`1-backlog.md`](series/1-backlog.md) | [`2-reviews-summary.md`](series/2-reviews-summary.md) | [`3-reviews.md`](series/3-reviews.md) |
-| [`books/`](books/) | [`1-backlog.md`](books/1-backlog.md) | [`2-reviews-summary.md`](books/2-reviews-summary.md) | [`3-reviews.md`](books/3-reviews.md) |
-| [`video-games/`](video-games/) | [`1-backlog.md`](video-games/1-backlog.md) | [`2-reviews-summary.md`](video-games/2-reviews-summary.md) | [`3-reviews.md`](video-games/3-reviews.md) |
-| [`music/`](music/) | [`1-backlog.md`](music/1-backlog.md) | [`2-reviews-summary.md`](music/2-reviews-summary.md) | [`3-reviews.md`](music/3-reviews.md) |
+| Folder                                   | Backlog                                         | Reviews summary                                                 | Reviews                                         |
+| ---------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------- |
+| [`films/`](films/)                       | [`1-backlog.md`](films/1-backlog.md)            | [`2-reviews-summary.md`](films/2-reviews-summary.md)            | [`3-reviews.md`](films/3-reviews.md)            |
+| [`series/`](series/)                     | [`1-backlog.md`](series/1-backlog.md)           | [`2-reviews-summary.md`](series/2-reviews-summary.md)           | [`3-reviews.md`](series/3-reviews.md)           |
+| [`books/`](books/)                       | [`1-backlog.md`](books/1-backlog.md)            | [`2-reviews-summary.md`](books/2-reviews-summary.md)            | [`3-reviews.md`](books/3-reviews.md)            |
+| [`video-games/`](video-games/)           | [`1-backlog.md`](video-games/1-backlog.md)      | [`2-reviews-summary.md`](video-games/2-reviews-summary.md)      | [`3-reviews.md`](video-games/3-reviews.md)      |
+| [`music/`](music/)                       | [`1-backlog.md`](music/1-backlog.md)            | [`2-reviews-summary.md`](music/2-reviews-summary.md)            | [`3-reviews.md`](music/3-reviews.md)            |
 | [`youtube-channels/`](youtube-channels/) | [`1-backlog.md`](youtube-channels/1-backlog.md) | [`2-reviews-summary.md`](youtube-channels/2-reviews-summary.md) | [`3-reviews.md`](youtube-channels/3-reviews.md) |
 
 - **`1-backlog.md`**: what I want to get to next, and who or what recommended it.
@@ -26,7 +26,7 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 ## 1. Backlog
 
 | Title | Creator | Year | Recommended by |
-|---|---|---|---|
+| ----- | ------- | ---- | -------------- |
 
 - Sorted by year, newest first.
 - "Recommended by" says who suggested it, or why I want to get to it.
@@ -34,7 +34,7 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 ## 2. Reviews summary
 
 | Date | Title | Creator | Year | Score |
-|---|---|---|---|---|
+| ---- | ----- | ------- | ---- | ----- |
 
 - Date is the day I logged it.
 - Sorted by date, newest first.
@@ -61,14 +61,14 @@ Two folders add one bullet at the end, after Review:
 
 The "Creator" column (and the matching review bullet) is named per medium:
 
-| Folder | Creator column | Year means |
-|---|---|---|
-| `films/` | Director | Release year |
-| `series/` | Creator | First aired |
-| `books/` | Author | Published |
-| `video-games/` | Developer | Released |
-| `music/` | Artist (Title is the album) | Released |
-| `youtube-channels/` | Host | Channel launched |
+| Folder              | Creator column              | Year means       |
+| ------------------- | --------------------------- | ---------------- |
+| `films/`            | Director                    | Release year     |
+| `series/`           | Creator                     | First aired      |
+| `books/`            | Author                      | Published        |
+| `video-games/`      | Developer                   | Released         |
+| `music/`            | Artist (Title is the album) | Released         |
+| `youtube-channels/` | Host                        | Channel launched |
 
 ## Formats
 
@@ -78,13 +78,13 @@ The "Creator" column (and the matching review bullet) is named per medium:
 
 ## Scoring
 
-| Score | Tier |
-|---|---|
-| 5 | All-time favorite |
-| 4 | Great |
-| 3 | Liked |
-| 2 | Fine |
-| 1 | Didn't like |
+| Score | Tier              |
+| ----- | ----------------- |
+| 5     | All-time favorite |
+| 4     | Great             |
+| 3     | Liked             |
+| 2     | Fine              |
+| 1     | Didn't like       |
 
 Half points are allowed (for example 2.5).
 
