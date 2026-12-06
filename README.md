@@ -29,10 +29,11 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ## 1. Backlog
 
-| Title | Creator | Year | Recommended by |
-| ----- | ------- | ---- | -------------- |
+| Date | Title | Creator | Year | Recommended by |
+| ---- | ----- | ------- | ---- | -------------- |
 
-- Sorted by year, newest first.
+- Date is the day I added it (YY/MM/DD).
+- Sorted by date added, newest first.
 - "Recommended by" says who suggested it, or why I want to get to it.
 
 ## 2. Reviews summary
