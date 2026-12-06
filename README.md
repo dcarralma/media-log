@@ -39,15 +39,12 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading plus one bulleted list, in this order:
+Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading (date logged, title, year, score and tier, e.g. `## 2026-12-05 · Congo Boy (2026) · 2.5 (between Fine and Liked)`) plus one bulleted list, in this order:
 
 ```
-## YYYY-MM-DD · Title (Year) · score
+## YYYY-MM-DD · Title (Year) · score (tier)
 
-- **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
-- **Title:** ...
 - **Director:** ...      (named per medium, see below)
-- **Score:** 4 (Great)   (number and tier; half points read e.g. 4.5 (between Great and All-time favorite))
 - **Summary:** two sentences on what it's about.
 - **Review:** what I thought.
 ```
@@ -55,7 +52,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 Two folders add one extra bullet at the end, after Review:
 
 - **Films** add **Watched** (where I watched it, and with whom).
-- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score`.
+- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) · score (tier)`.
 
 ### Creator column per folder
 
@@ -80,7 +77,7 @@ A dash (–) marks a value I don't know or haven't given yet.
 | 2 | Fine |
 | 1 | Didn't like |
 
-Half points are allowed (for example 2.5). The score appears in the summary table and in the review heading.
+Half points are allowed (for example 2.5). The score appears in the summary table and, with its tier word, in the review heading.
 
 ## AI disclosure
 
