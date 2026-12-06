@@ -7,6 +7,7 @@ Longer thoughts on what I've watched, newest first. Scores live in [watched.md](
 - **Title:** Congo Boy
 - **Director:** Rafiki Fariala
 - **Reviewed:** 2026-12-05
+- **Watched:** Diagonal cinema, Montpellier, with Monica (Michelle's roommate)
 
 **Summary:** In Bangui, capital of the Central African Republic, a 17-year-old Congolese refugee is left to raise his four younger siblings after their parents are jailed, hiding the family's origins amid armed conflict. He washes cars and sells water to get by while studying for his final exams and dreaming of becoming a rapper.
 
