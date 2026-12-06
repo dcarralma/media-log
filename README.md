@@ -66,3 +66,7 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 | 1 | Didn't like |
 
 Half points are allowed (for example 2.5).
+
+## AI disclosure
+
+This repository is written and maintained almost entirely with AI (Claude). I don't edit the files directly: I share what I've watched, read, played or listened to, along with my opinions and scores, and the AI turns them into these lists and reviews.
