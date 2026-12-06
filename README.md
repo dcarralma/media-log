@@ -13,16 +13,16 @@ One folder per medium:
 | [`games/`](games/) | Video games |
 | [`music/`](music/) | Albums and music |
 
-Each folder holds two lists, one for what I've finished (with a score) and one for what's next:
+Each folder holds three files: a short list of what I've finished (just the scores), longer reviews of those, and a list of what's next.
 
-| Folder | Finished | Next |
-|---|---|---|
-| `films-tv/` | [`watched.md`](films-tv/watched.md) | [`to-watch.md`](films-tv/to-watch.md) |
-| `books/` | [`read.md`](books/read.md) | [`to-read.md`](books/to-read.md) |
-| `games/` | [`played.md`](games/played.md) | [`to-play.md`](games/to-play.md) |
-| `music/` | [`listened.md`](music/listened.md) | [`to-listen.md`](music/to-listen.md) |
+| Folder | Finished | Reviews | Next |
+|---|---|---|---|
+| `films-tv/` | [`watched.md`](films-tv/watched.md) | [`reviews.md`](films-tv/reviews.md) | [`to-watch.md`](films-tv/to-watch.md) |
+| `books/` | [`read.md`](books/read.md) | [`reviews.md`](books/reviews.md) | [`to-read.md`](books/to-read.md) |
+| `games/` | [`played.md`](games/played.md) | [`reviews.md`](games/reviews.md) | [`to-play.md`](games/to-play.md) |
+| `music/` | [`listened.md`](music/listened.md) | [`reviews.md`](music/reviews.md) | [`to-listen.md`](music/to-listen.md) |
 
-Lists are simple markdown tables, sorted by year, newest first.
+Lists are simple markdown tables, sorted by year, newest first. Reviews have one heading per title, `## Title (Year) · score`, newest first.
 
 ## Scoring
 
