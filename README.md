@@ -33,7 +33,7 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 2. Reviews summary
 
-- Columns: **Date · Year · Title · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD).
+- Columns: **Date · Title · Year · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD).
 - Sorted by date logged, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
