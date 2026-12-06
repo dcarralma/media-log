@@ -1,3 +1,0 @@
-# Games
-
-Nothing logged yet.

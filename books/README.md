@@ -1,3 +1,0 @@
-# Books
-
-Nothing logged yet.

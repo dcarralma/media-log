@@ -1,3 +1,0 @@
-# Music
-
-Nothing logged yet.
