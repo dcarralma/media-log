@@ -58,7 +58,7 @@ One entry per row of the reviews summary, in the same order (review date, newest
 
 Two folders add one bullet at the end, after Review:
 
-- **Films:** **Watched at:** where I watched it, and with whom.
+- **Films:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
 - **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) (Year) · score/5`.
 
 ## Creator and Year per folder
