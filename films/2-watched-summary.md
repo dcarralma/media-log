@@ -6,3 +6,4 @@ Everything I've watched, with its score ([scoring](../README.md#scoring)). Sorte
 |---|---|---|---|
 | 2026-12-05 | 2026 | Congo Boy | 2.5 |
 | 2026-12-05 | 2025 | The Secret Agent (O Agente Secreto) | 4 |
+| 2026-12-03 | 1997 | Happy Together | 4.5 |
