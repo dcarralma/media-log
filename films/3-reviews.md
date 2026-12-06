@@ -7,7 +7,7 @@ Longer write-ups of some of what I've watched, in the same order as [2-reviews-s
 - **Director:** Rafiki Fariala
 - **Summary:** In Bangui, capital of the Central African Republic, a 17-year-old Congolese refugee is left to raise his four younger siblings after their parents are jailed, hiding the family's origins amid armed conflict. He washes cars and sells water to get by while studying for his final exams and dreaming of becoming a rapper.
 - **Review:** Fariala's debut is a sweet, tender portrait of a family holding together, and at its best it is genuinely alive: the bar scenes and the bursts of song have a warmth and energy the rest of the film can't always sustain. That lightness comes at a cost, though. The performances rarely register the danger around them, so a story set amid war plays with surprisingly little fear or tension, and the ending tips over into the sentimental.
-- **Watched:** diagonal cinema, Montpellier, with Monica (Michelle's roommate)
+- **Watched:** at the Diagonal cinema, Montpellier, with Monica (Michelle's roommate)
 
 ## 26/12/05 · The Secret Agent (O Agente Secreto) (2025) · 4/5
 
