@@ -5,6 +5,6 @@ What I want to watch next, and who or what recommended it. Sorted by date added,
 | Date     | Title               | Creator                        | Year | Recommended by                     |
 | -------- | ------------------- | ------------------------------ | ---- | ---------------------------------- |
 | 26/12/06 | Pride and Prejudice | Dolly Alderton                 | 2026 | Liked Austen's novel; good reviews |
-| 26/12/06 | La Mesías           | Javier Ambrossi & Javier Calvo | 2023 | Want to watch more by Los Javis    |
-| 26/12/06 | Veneno              | Javier Ambrossi & Javier Calvo | 2020 | Want to watch more by Los Javis    |
 | 26/11/29 | The Gentlemen       | Guy Ritchie                    | 2024 | Damien and Alex, at Osteria        |
+| 26/11/01 | La Mesías           | Javier Ambrossi & Javier Calvo | 2023 | Want to watch more by Los Javis    |
+| 26/11/01 | Veneno              | Javier Ambrossi & Javier Calvo | 2020 | Want to watch more by Los Javis    |
