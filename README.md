@@ -47,6 +47,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 - **Date:** YYYY-MM-DD   (day I logged it, same as in the reviews summary)
 - **Title:** ...
 - **Director:** ...      (named per medium, see below)
+- **Score:** 4 (Great)   (number and tier; half points read e.g. 4.5 (between Great and All-time favorite))
 - **Summary:** two sentences on what it's about.
 - **Review:** what I thought.
 ```
