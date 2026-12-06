@@ -33,16 +33,16 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 
 ### 2. Reviews summary
 
-- Columns: **Date · Title · Year · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YYYY-MM-DD).
+- Columns: **Date · Title · Year · Creator · Score**, the same in every folder (Creator is named per medium, see below). Date is the day I logged it (YY/MM/DD).
 - Sorted by date logged, newest first.
 - Logging started in December 2026; things finished before that aren't listed.
 
 ### 3. Reviews
 
-Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading (date logged, title, year, score, e.g. `## 2026-12-05 · Congo Boy (2026) · 2.5/5`) plus one bulleted list, in this order:
+Only for the titles I want to say more about, in the same order as the reviews summary (date logged, newest first). Every entry is a heading (date logged, title, year, score, e.g. `## 26/12/05 · Congo Boy (2026) · 2.5/5`) plus one bulleted list, in this order:
 
 ```
-## YYYY-MM-DD · Title (Year) · score/5
+## YY/MM/DD · Title (Year) · score/5
 
 - **Director:** ...      (named per medium, see below)
 - **Summary:** two sentences on what it's about.
@@ -52,7 +52,7 @@ Only for the titles I want to say more about, in the same order as the reviews s
 Two folders add one extra bullet at the end, after Review:
 
 - **Films** add **Watched at** (where I watched it, and with whom).
-- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YYYY-MM-DD · [Channel name](channel link) (Year) · score/5`.
+- **YouTube channels** add **Top 3 videos** (a nested list of links), and link the channel in the heading: `## YY/MM/DD · [Channel name](channel link) (Year) · score/5`.
 
 ### Creator column per folder
 

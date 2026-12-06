@@ -2,7 +2,7 @@
 
 Longer write-ups of the channels I follow, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
-## 2026-12-06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon) (2015) · 4/5
+## 26/12/06 · [History Buffs](https://www.youtube.com/c/HistoryBuffsLondon) (2015) · 4/5
 
 - **Host:** Nick Hodges
 - **Summary:** Nick Hodges reviews historical films, comparing what's on screen with what really happened. Each episode digs into the real events, people and details behind a film, and how much the filmmakers got right.
