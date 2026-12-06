@@ -29,7 +29,7 @@ Longer write-ups of some of what I've watched, newest first. Scores for everythi
 - **Date:** 2026-12-03
 - **Title:** Happy Together
 - **Director:** Wong Kar-wai
-- **Watched:** At home, with my girlfriend
+- **Watched:** At home, with Michelle
 
 **Summary:** Lai Yiu-fai (Tony Leung) and Ho Po-wing (Leslie Cheung), a volatile couple from Hong Kong, travel to Argentina to see the Iguazu Falls, but split up on the way, leaving Fai stranded in Buenos Aires without money to fly home. Working in a tango bar and then a Chinese restaurant kitchen, he befriends Chang (Chang Chen), a young Taiwanese co-worker, while Po-wing keeps drifting back into his life.
 
