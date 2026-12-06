@@ -40,13 +40,13 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 | Date | Title | Creator | Year | Score |
 | ---- | ----- | ------- | ---- | ----- |
 
-- Date is the day I logged it (or, for something added later, the day I finished it).
-- Sorted by date, newest first.
+- Date is the date of the review (YY/MM/DD), the same as in the review's heading.
+- Sorted by review date, newest first.
 - Logging started in late 2026; older things are only listed when I add them on purpose.
 
 ## 3. Reviews
 
-One entry per row of the reviews summary, in the same order (date, newest first). Each entry is a heading plus one bulleted list:
+One entry per row of the reviews summary, in the same order (review date, newest first). Each entry is a heading plus one bulleted list:
 
 ```
 ## YY/MM/DD · Title (Year) · score/5
@@ -76,7 +76,7 @@ The "Creator" column (and the matching review bullet) is named per medium:
 
 ## Formats
 
-- **Dates:** YY/MM/DD (e.g. 26/12/05).
+- **Dates:** the date of the review, written YY/MM/DD (e.g. 26/12/05).
 - **Scores:** out of 5, written as e.g. 4/5 or 4.5/5, in the reviews summary and in the review heading.
 - **Unknown values:** a dash (–).
 
