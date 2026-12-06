@@ -66,7 +66,7 @@ YouTube channels use their own entry:
 2. [Video title](link)
 3. [Video title](link)
 
-**Why I love it:** what I get out of it.
+**Review:** what I think of it.
 ```
 
 ### Extra column per folder
