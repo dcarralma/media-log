@@ -24,21 +24,25 @@ Every folder has the same three files, numbered so they sort in the same order:
 | `video-games/` | [`1-to-play.md`](video-games/1-to-play.md) | [`2-played-summary.md`](video-games/2-played-summary.md) | [`3-played-reviews.md`](video-games/3-played-reviews.md) |
 | `music/` | [`1-to-listen.md`](music/1-to-listen.md) | [`2-listened-summary.md`](music/2-listened-summary.md) | [`3-listened-reviews.md`](music/3-listened-reviews.md) |
 
-### 1. To do
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Watched Summary`), one intro line, then its content.
 
-Things I want to watch, read, play or listen to, and where the idea came from.
+### 1. To do (`1-to-watch`, `1-to-read`, `1-to-play`, `1-to-listen`)
 
-- Columns: **Year · Title · Recommended by** (books add Author, video games Platform, music Artist).
-- Sorted by year, newest first.
+What I want to get to next, and who or what recommended it.
 
-### 2. Summary
+- Columns: **Year · Title · [extra] · Recommended by**
+- Sorted by year of release, newest first.
+- When I finish something, it moves from here to the summary.
 
-A short list of everything I've finished, with just the score.
+### 2. Summary (`2-<verb>-summary`)
 
-- Columns: **Date · Year · Title · Score** (books add Author, video games Platform, music Artist). Date is when I finished it.
-- Sorted by date, newest first. Logging starts on 2026-12-05.
+Everything I've finished, with just the score. `<verb>` is watched, read, played or listened.
 
-### 3. Reviews
+- Columns: **Date · Year · Title · [extra] · Score**. Date is the day I finished it (YYYY-MM-DD).
+- Sorted by date finished, newest first.
+- Logging starts on 2026-12-05; older titles aren't listed.
+
+### 3. Reviews (`3-<verb>-reviews`)
 
 Longer write-ups, only for the titles I want to say more about. One entry per title, newest first:
 
@@ -46,14 +50,25 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 ## Title (Year) · score
 
 - **Title:** ...
-- **Director:** ...   (or Author, Developer, Artist)
+- **Director:** ...        (books: Author · video games: Developer · music: Artist)
 - **Reviewed:** YYYY-MM-DD
-- **Watched:** where, and with whom
+- **Watched:** where, and with whom   (or Read / Played / Listened)
 
 **Summary:** two sentences on what it's about.
 
 **Review:** what I thought.
 ```
+
+### Extra column per folder
+
+| Folder | Extra column |
+|---|---|
+| `films/`, `series/` | none |
+| `books/` | Author |
+| `video-games/` | Platform |
+| `music/` | Artist (Title is the album) |
+
+A dash (–) marks a value I don't know or haven't given yet.
 
 ## Scoring
 
@@ -65,7 +80,7 @@ Longer write-ups, only for the titles I want to say more about. One entry per ti
 | 2 | Fine |
 | 1 | Didn't like |
 
-Half points are allowed (for example 2.5).
+Half points are allowed (for example 2.5). The score appears in the summary table and in the review heading.
 
 ## AI disclosure
 

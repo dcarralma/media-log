@@ -1,3 +1,3 @@
-# Video games: Reviews
+# Video Games: Played Reviews
 
-Longer thoughts, newest first. Scores live in [2-played-summary.md](2-played-summary.md).
+Longer write-ups of some of what I've played, newest first. Scores for everything are in [2-played-summary.md](2-played-summary.md).

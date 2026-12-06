@@ -1,6 +1,6 @@
 # Films: To Watch
 
-Sorted by year, newest first.
+What I want to watch next, and who or what recommended it. Sorted by year, newest first. Finished titles move to [2-watched-summary.md](2-watched-summary.md).
 
 | Year | Title | Recommended by |
 |---|---|---|
