@@ -2,5 +2,5 @@
 
 Sorted by year, newest first.
 
-| Year | Title | Author | Notes |
+| Year | Title | Author | Recommended by |
 |---|---|---|---|

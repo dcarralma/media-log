@@ -2,5 +2,5 @@
 
 Sorted by year, newest first.
 
-| Year | Album | Artist | Notes |
+| Year | Album | Artist | Recommended by |
 |---|---|---|---|

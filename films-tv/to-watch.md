@@ -2,8 +2,8 @@
 
 Sorted by year, newest first.
 
-| Year | Title | Type | Notes |
+| Year | Title | Type | Recommended by |
 |---|---|---|---|
-| 2024 | The Gentlemen | Series (Netflix) | |
-| 1977 | The Duellists | Film | |
-| 1964 | Zulu | Film | |
+| 2024 | The Gentlemen | Series (Netflix) | Damien and Alex, at Osteria |
+| 1977 | The Duellists | Film | – |
+| 1964 | Zulu | Film | – |
