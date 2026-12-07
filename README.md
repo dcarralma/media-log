@@ -2,7 +2,7 @@
 
 > **AI disclosure:** this repository is written and maintained almost entirely with AI. See [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
 
-My personal log of films, series, books, video games, music, YouTube channels and podcasts: what I want to get to, what I've finished, how I rated it, and what I thought.
+My personal log of films, documentaries, series, books, video games, music, YouTube channels and podcasts: what I want to get to, what I've finished, how I rated it, and what I thought.
 
 ## Folders and files
 
@@ -11,6 +11,7 @@ There's one folder per medium, and every folder has the same three files:
 | Folder                                   | Backlog                                         | Reviews summary                                                 | Reviews                                         |
 | ---------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------- |
 | [`films/`](films/)                       | [`1-backlog.md`](films/1-backlog.md)            | [`2-reviews-summary.md`](films/2-reviews-summary.md)            | [`3-reviews.md`](films/3-reviews.md)            |
+| [`documentaries/`](documentaries/)       | [`1-backlog.md`](documentaries/1-backlog.md)    | [`2-reviews-summary.md`](documentaries/2-reviews-summary.md)    | [`3-reviews.md`](documentaries/3-reviews.md)    |
 | [`series/`](series/)                     | [`1-backlog.md`](series/1-backlog.md)           | [`2-reviews-summary.md`](series/2-reviews-summary.md)           | [`3-reviews.md`](series/3-reviews.md)           |
 | [`books/`](books/)                       | [`1-backlog.md`](books/1-backlog.md)            | [`2-reviews-summary.md`](books/2-reviews-summary.md)            | [`3-reviews.md`](books/3-reviews.md)            |
 | [`video-games/`](video-games/)           | [`1-backlog.md`](video-games/1-backlog.md)      | [`2-reviews-summary.md`](video-games/2-reviews-summary.md)      | [`3-reviews.md`](video-games/3-reviews.md)      |
@@ -24,7 +25,7 @@ There's one folder per medium, and every folder has the same three files:
 
 Files 2 and 3 always correspond: every row in the reviews summary has a matching entry in the reviews file, in the same order.
 
-Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films and YouTube channels.
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films, documentaries and YouTube channels.
 
 "Finished" means watched, read, played or listened to; for YouTube channels and podcasts, it means I follow it. When I finish something, it moves from the backlog into both files: a row in the reviews summary and a full entry in the reviews.
 
@@ -59,9 +60,9 @@ One entry per row of the reviews summary, in the same order (review date, newest
 - **Review:** what I thought.
 ```
 
-Two folders add one bullet at the end, after Review:
+Three folders add one bullet at the end, after Review:
 
-- **Films:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
+- **Films and documentaries:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
 - **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) · score/5`.
 
 ## Creator and Year per folder
@@ -71,6 +72,7 @@ The "Creator" column (and the matching review bullet) is named per medium:
 | Folder              | Creator column              | Year means       |
 | ------------------- | --------------------------- | ---------------- |
 | `films/`            | Director                    | Release year     |
+| `documentaries/`    | Director                    | Release year     |
 | `series/`           | Creator                     | First aired      |
 | `books/`            | Author                      | Published        |
 | `video-games/`      | Developer                   | Released         |
