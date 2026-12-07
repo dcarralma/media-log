@@ -82,7 +82,6 @@ The "Creator" column (and the matching review bullet) is named per medium:
 
 - **Dates:** written YY/MM/DD (e.g. 26/12/05). In the backlog, the day I added it; in the reviews summary and reviews, the date of the review.
 - **Scores:** out of 5, written as e.g. 4/5 or 4.5/5, in the reviews summary and in the review heading.
-- **Unknown values:** a dash (–).
 
 ## Scoring
 
