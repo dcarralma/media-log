@@ -25,7 +25,7 @@ There's one folder per medium, and every folder has the same three files:
 
 Files 2 and 3 always correspond: every row in the reviews summary has a matching entry in the reviews file, in the same order.
 
-Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films, documentaries and YouTube channels.
+Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Summary`) and one intro line. The backlog and the reviews summary have exactly the same structure in every folder; reviews share one structure, with one extra bullet for films, documentaries, series and YouTube channels.
 
 "Finished" means watched, read, played or listened to; for YouTube channels and podcasts, it means I follow it. When I finish something, it moves from the backlog into both files: a row in the reviews summary and a full entry in the reviews.
 
@@ -60,9 +60,9 @@ One entry per row of the reviews summary, in the same order (review date, newest
 - **Review:** what I thought.
 ```
 
-Three folders add one bullet at the end, after Review:
+Four folders add one bullet at the end, after Review:
 
-- **Films and documentaries:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
+- **Films, documentaries and series:** **Watched:** where I watched it, and with whom (e.g. `- **Watched:** at home, with Michelle`).
 - **YouTube channels:** **Top 3 videos:** a nested list of links. The channel name in the heading links to the channel: `## YY/MM/DD · [Channel name](channel link) · score/5`.
 
 ## Creator and Year per folder
