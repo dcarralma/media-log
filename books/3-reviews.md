@@ -2,6 +2,13 @@
 
 Full reviews of everything I've read, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/09 · April in Paris · 3/5
+
+- **Author:** Ursula K. Le Guin
+- **Year:** 1962
+- **Summary:** Barry Pennywither, a lonely American scholar of late-medieval French poetry stuck in a Paris garret, is pulled back to 1482 when the equally lonely alchemist Jehan Lenoir tries to summon a devil. The two become friends, and Lenoir's spells soon bring in more solitary souls, among them a Gaulish slave from Roman times and an archaeologist from the far future.
+- **Review:** Le Guin's first professional sale is a slight but charming fable about loneliness and the companionship that cures it. Its portrait of the isolated scholar, more at home with fifteenth-century manuscripts than with the people around him, rings especially true for anyone who has lived the academic life, and the gentle comedy of strangers from four eras finding one another is warm, if thin. Lighter than what was to come, but quietly affecting.
+
 ## 26/12/06 · Semley's Necklace · 3.5/5
 
 - **Author:** Ursula K. Le Guin
