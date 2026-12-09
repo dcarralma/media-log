@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/08 · Lincoln · 3.5/5
+
+- **Director:** Steven Spielberg
+- **Year:** 2012
+- **Summary:** In January 1865, with the Civil War nearing its end, Abraham Lincoln (Daniel Day-Lewis) fights to pass the Thirteenth Amendment abolishing slavery through a divided House of Representatives. He bargains, cajoles and trades favours with allies and opponents alike, racing to secure the votes before peace makes the amendment harder to pass.
+- **Review:** Spielberg's Lincoln is a handsomely crafted film, anchored by a superb Daniel Day-Lewis, whose Lincoln is surprisingly wily, calculating and ruthlessly pragmatic, and by a deep bench of supporting performances. True to form, the film flatters America a little: Black characters stay largely on the margins while white politicians do the good deeds, arguably the historical exception. Its speech-driven scenes turn theatrical at times. But this is exactly the Spielberg one expects, and on those terms it is an absorbing, well-acted piece of history.
+- **Watched:** at home, alone
+
 ## 26/12/05 · Congo Boy · 2.5/5
 
 - **Director:** Rafiki Fariala
