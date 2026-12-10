@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/10 · Troy · 2/5
+
+- **Director:** Wolfgang Petersen
+- **Year:** 2004
+- **Summary:** When the Trojan prince Paris (Orlando Bloom) runs off with Helen, wife of the Spartan king Menelaus, Agamemnon gathers a vast Greek army to besiege Troy. The war hinges on two great warriors, the proud, restless Achilles (Brad Pitt) and Troy's dutiful defender Hector (Eric Bana).
+- **Review:** As a lover of historical epics, I expected to enjoy Wolfgang Petersen's Troy, yet even as mythology rather than history, it disappoints. The performances are flat and the dialogue stilted, and Brad Pitt's Achilles is a blank: his motives stay murky and his romance with Briseis never convinces. Neither battles nor drama hold together: the Trojans abandon their walls to fight in the open for no good reason, and Paris drags his city into war with barely a word of reproach. Slowly paced and long, it is lavish but rarely gripping.
+- **Watched:** at home, alone
+
 ## 26/12/08 · Lincoln · 3.5/5
 
 - **Director:** Steven Spielberg
