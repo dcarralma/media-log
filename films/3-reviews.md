@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/11 · Dune: Part One · 4/5
+
+- **Director:** Denis Villeneuve
+- **Year:** 2021
+- **Summary:** Paul Atreides's family is put in charge of the desert planet Arrakis, the only source of the precious spice, where it is betrayed by the rival House Harkonnen. The film adapts the first half of Frank Herbert's 1965 novel and won six Oscars, including Best Cinematography and Best Visual Effects.
+- **Review:** Villeneuve delivers a visual spectacle of rare scale. The cinematography, the monumental design and the seamless effects make Arrakis overwhelming in both beauty and menace. The ensemble is uniformly strong, and the Harkonnens make chilling, grotesque villains. The narrative is less convincing. So far it follows a familiar chosen-one arc, with a hero marked for greatness from the first frame and cast as everyone's saviour. One can only hope the films follow Herbert's novels, which come to question the saviour myth, though I have my doubts.
+- **Watched:** at home, with Michelle
+
 ## 26/12/10 · Troy · 2/5
 
 - **Director:** Wolfgang Petersen
