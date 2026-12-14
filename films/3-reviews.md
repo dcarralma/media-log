@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/14 · Dune: Part Two · 4/5
+
+- **Director:** Denis Villeneuve
+- **Year:** 2024
+- **Summary:** Paul Atreides joins Chani and the Fremen in a guerrilla war against the Harkonnens, who destroyed his family. Torn between love and a prophecy of holy war, he must decide whether to embrace the role of messiah.
+- **Review:** Dune: Part Two slightly improves on its predecessor while keeping its main strengths: striking visuals, well-staged action, a strong score and convincing effects. Elements that could have looked silly, such as worm-riding, the Voice and the sandwalk, are handled with enough confidence to work well. The Harkonnens are an enjoyable presence, if somewhat cartoonish in their villainy. The story is a little less compelling than the craft: the characters can feel flat, the ending only hints at what comes next, and some of the novel's politics and philosophy gets lost. A very enjoyable, impressive spectacle.
+- **Watched:** at home, with Michelle and Monica
+
 ## 26/12/11 · Dune: Part One · 4/5
 
 - **Director:** Denis Villeneuve
