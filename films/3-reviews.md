@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/16 · Dune: Part Three · 3/5
+
+- **Director:** Denis Villeneuve
+- **Year:** 2026
+- **Summary:** Years after seizing the imperial throne, Paul Atreides rules over a galaxy-spanning holy war waged in his name while conspirators plot to bring him down. The film concludes Villeneuve's trilogy, adapting Frank Herbert's 1969 novel Dune Messiah.
+- **Review:** Dune: Part Three keeps the trilogy's craft at its peak. The visuals and cinematography are as impressive as ever, and the costumes stand out in particular, lavish and inventive. The story, however, is a clear step down. The plot is convoluted and often hard to follow, and the characters' choices rarely make sense, with the protagonists putting themselves in danger again and again for no clear reason. That undercuts the drama all the spectacle is meant to serve. It is a gorgeous film to look at but a frustrating one to follow, and the weakest of the three.
+- **Watched:** at the Diagonal cinema, Montpellier, with Alex, Damien, Michelle and Monica
+
 ## 26/12/14 · Dune: Part Two · 4/5
 
 - **Director:** Denis Villeneuve
@@ -10,7 +18,7 @@ Full reviews of everything I've watched, in the same order as [2-reviews-summary
 - **Review:** Dune: Part Two slightly improves on its predecessor while keeping its main strengths: striking visuals, well-staged action, a strong score and convincing effects. Elements that could have looked silly, such as worm-riding, the Voice and the sandwalk, are handled with enough confidence to work well. The Harkonnens are an enjoyable presence, if somewhat cartoonish in their villainy. The story is a little less compelling than the craft: the characters can feel flat, the ending only hints at what comes next, and some of the novel's politics and philosophy gets lost. A very enjoyable, impressive spectacle.
 - **Watched:** at home, with Michelle and Monica
 
-## 26/12/11 · Dune: Part One · 4/5
+## 26/12/11 · Dune: Part One · 3.5/5
 
 - **Director:** Denis Villeneuve
 - **Year:** 2021
