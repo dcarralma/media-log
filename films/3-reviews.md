@@ -7,7 +7,7 @@ Full reviews of everything I've watched, in the same order as [2-reviews-summary
 - **Director:** Denis Villeneuve
 - **Year:** 2026
 - **Summary:** Years after seizing the imperial throne, Paul Atreides rules over a galaxy-spanning holy war waged in his name while conspirators plot to bring him down. The film concludes Villeneuve's trilogy, adapting Frank Herbert's 1969 novel Dune Messiah.
-- **Review:** Dune: Part Three keeps the trilogy's craft at its peak. The visuals and cinematography are as impressive as ever, and the costumes stand out in particular, lavish and inventive. The story, however, is a clear step down. The plot is convoluted and often hard to follow, and the characters' choices rarely make sense, with the protagonists putting themselves in danger again and again for no clear reason. That undercuts the drama all the spectacle is meant to serve. It is a gorgeous film to look at but a frustrating one to follow, and the weakest of the three.
+- **Review:** Visually, Dune: Part Three remains a triumph: the cinematography is as commanding as ever and the costumes are superb. Dramatically, it falters. Rather than dramatizing years of upheaval, the film summarizes them, and history that is told rather than experienced carries little weight. The plot grows convoluted, the characters' choices strain belief, and a finale built on generic, theme-park action, its emperor personally manning a bazooka, exposes how thin the logic has become. Nor does the casting help: Chalamet and Zendaya never convince as older versions of their characters. A gorgeous but frustrating conclusion.
 - **Watched:** at the Diagonal cinema, Montpellier, with Alex, Damien, Michelle and Monica
 
 ## 26/12/14 · Dune: Part Two · 4/5
