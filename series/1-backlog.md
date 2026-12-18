@@ -4,6 +4,7 @@ What I want to watch next, and who or what recommended it. Sorted by date added,
 
 | Date     | Title                           | Creator                                    | Year | Recommended by                     |
 | -------- | ------------------------------- | ------------------------------------------ | ---- | ---------------------------------- |
+| 26/12/18 | Eldorado                        | Tarek Haoudy & Nacim Mehtar                | 2026 | Read about it online               |
 | 26/12/18 | Cien Años de Soledad (Season 2) | José Rivera & Natalia Santa                | 2026 | Michelle                           |
 | 26/12/18 | Los Años Nuevos                 | Rodrigo Sorogoyen, Sara Cano & Paula Fabra | 2024 | Mariona                            |
 | 26/12/12 | American Horror Story           | Ryan Murphy & Brad Falchuk                 | 2011 | Alex and Damien                    |
