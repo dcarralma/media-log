@@ -4,6 +4,7 @@ What I want to watch next, and who or what recommended it. Sorted by date added,
 
 | Date     | Title           | Director                             | Year | Recommended by                        |
 | -------- | --------------- | ------------------------------------ | ---- | ------------------------------------- |
+| 26/12/18 | As Bestas       | Rodrigo Sorogoyen                    | 2022 | Mariona                               |
 | 26/12/11 | Wicker          | Eleanor Wilson & Alex Huston Fischer | 2026 | Alex and Damien                       |
 | 26/12/06 | Wild Horse Nine | Martin McDonagh                      | 2026 | Monica and Emre                       |
 | 26/11/23 | The Duellists   | Ridley Scott                         | 1977 | History Buffs (YouTube channel)       |
