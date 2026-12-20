@@ -2,6 +2,14 @@
 
 Full reviews of everything I've watched, in the same order as [2-reviews-summary.md](2-reviews-summary.md).
 
+## 26/12/20 · Pride and Prejudice (Season 1) · 2/5
+
+- **Creator:** Dolly Alderton
+- **Year:** 2026
+- **Summary:** Dolly Alderton's six-part Netflix adaptation of Jane Austen's 1813 novel follows Elizabeth Bennet, one of five sisters whose family estate will pass to a male cousin, as she clashes with the proud, wealthy Mr Darcy. The series expands the role of Mrs Bennet and the wider family, giving their anxieties about marriage and money more room.
+- **Review:** Even for a viewer wary of the story, this adaptation disappoints by trying to be two things at once. It keeps Austen's world, where the sisters never look beyond marriage and the aristocracy's wealth goes unexamined, yet bolts on a 2026 feminism the material cannot carry. Mrs Bennet cheers Lydia's match with Wickham, then tells Lizzy she needn't marry Darcy. The leads lack chemistry, so Lizzy seems won over by Pemberley alone. The sisters never read as one family, Collins and Lady Catherine tip into farce, and the rich-husband ending plays as a fairy tale.
+- **Watched:** at home, with Michelle
+
 ## 26/12/07 · Slow Horses (Season 1) · 2/5
 
 - **Creator:** Will Smith
