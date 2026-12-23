@@ -1,7 +1,5 @@
 # media-log
 
-> **AI disclosure:** this repository is written and maintained almost entirely with AI. See [AI-DISCLOSURE.md](AI-DISCLOSURE.md).
-
 My personal log of films, documentaries, series, books, video games, music, YouTube channels and podcasts: what I want to get to, what I've finished, how I rated it, and what I thought.
 
 ## Folders and files
