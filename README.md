@@ -37,6 +37,18 @@ Each file starts with a heading (`# <Folder>: <File>`, e.g. `# Films: Reviews Su
 - Date is the day I added it (YY/MM/DD).
 - Sorted by date added, newest first.
 - "Recommended by" says who suggested it, or why I want to get to it.
+- Each backlog has a maximum size. When one is full, something has to be removed before anything new is added.
+
+| Folder              | Maximum entries |
+| ------------------- | --------------- |
+| `films/`            | 25              |
+| `documentaries/`    | 15              |
+| `series/`           | 15              |
+| `books/`            | 10              |
+| `video-games/`      | 10              |
+| `music/`            | 10              |
+| `youtube-channels/` | 10              |
+| `podcasts/`         | 10              |
 
 ## 2. Reviews summary
 
